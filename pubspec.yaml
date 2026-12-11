@@ -1,0 +1,13 @@
+name: school_flutter
+description: School pickup check
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  face_recognition_sdk:
+    path: ../face_recognition_sdk
